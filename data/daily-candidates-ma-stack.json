@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "strategy": "maStack",
   "scanned": 160,
-  "generatedAt": "2026-12-24T17:24:15.802Z",
+  "generatedAt": "2026-12-25T17:18:18.400Z",
   "candidates": [
     {
       "code": "2851",
       "name": "中再保",
       "market": "上市",
       "suffix": ".TW",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "entry": 46.1,
       "stopLoss": 41.85,
       "takeProfit1": 52.48,
       "takeProfit2": 54.6,
       "riskPct": 9.22,
       "score": 100,
-      "note": "糾結 4/5｜突破20日高｜量 2x"
+      "note": "糾結 5/5｜突破20日高｜量 1.9x"
     }
   ],
   "history": {
@@ -1023,6 +1023,14 @@
       },
       {
         "date": "2026-12-23",
+        "open": 42.900001525878906,
+        "high": 44,
+        "low": 42.650001525878906,
+        "close": 44,
+        "volume": 7715.3
+      },
+      {
+        "date": "2026-12-24",
         "open": 44.3,
         "high": 46.1,
         "low": 44.2,
