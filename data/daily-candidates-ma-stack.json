@@ -1,22 +1,22 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "strategy": "maStack",
   "scanned": 160,
-  "generatedAt": "2026-12-31T18:00:09.522Z",
+  "generatedAt": "2027-01-01T18:24:05.275Z",
   "candidates": [
     {
       "code": "1452",
       "name": "宏益",
       "market": "上市",
       "suffix": ".TW",
-      "date": "2026-12-30",
-      "entry": 11,
-      "stopLoss": 9.84,
-      "takeProfit1": 12.74,
-      "takeProfit2": 13.32,
-      "riskPct": 10.55,
+      "date": "2026-12-31",
+      "entry": 11.6,
+      "stopLoss": 9.92,
+      "takeProfit1": 14.12,
+      "takeProfit2": 14.96,
+      "riskPct": 14.48,
       "score": 100,
-      "note": "糾結 5/5｜突破20日高｜量 35.9x"
+      "note": "糾結 4/5｜突破20日高｜量 67.2x"
     }
   ],
   "history": {
@@ -1028,6 +1028,14 @@
         "low": 10.149999618530273,
         "close": 11,
         "volume": 1466.083
+      },
+      {
+        "date": "2026-12-31",
+        "open": 10.95,
+        "high": 12.1,
+        "low": 10,
+        "close": 11.6,
+        "volume": 7514
       }
     ]
   }

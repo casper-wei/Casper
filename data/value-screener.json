@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "strategy": "value",
   "scanned": 260,
-  "generatedAt": "2026-12-31T18:00:12.819Z",
+  "generatedAt": "2027-01-01T18:24:08.194Z",
   "rows": [
     {
       "code": "2603",
@@ -22,7 +22,7 @@
       "fairLow": 367.21,
       "fairHigh": 550.81,
       "technicalEntry": "站上20MA",
-      "backtestReturn": 15.57
+      "backtestReturn": 14.59
     },
     {
       "code": "2609",
@@ -42,7 +42,7 @@
       "fairLow": 104.5,
       "fairHigh": 144.31,
       "technicalEntry": "站上20MA",
-      "backtestReturn": 6.81
+      "backtestReturn": 5.91
     },
     {
       "code": "2615",
@@ -64,7 +64,7 @@
       "fairLow": 181.9,
       "fairHigh": 272.84,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -2.71
+      "backtestReturn": -3.59
     },
     {
       "code": "2347",
@@ -86,7 +86,7 @@
       "fairLow": 86.95,
       "fairHigh": 130.43,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -24.43
+      "backtestReturn": -23.49
     },
     {
       "code": "2027",
@@ -108,7 +108,7 @@
       "fairLow": 57.67,
       "fairHigh": 86.5,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -1.88
+      "backtestReturn": -1.47
     },
     {
       "code": "5871",
@@ -130,7 +130,7 @@
       "fairLow": 108.96,
       "fairHigh": 163.43,
       "technicalEntry": "等站回60MA",
-      "backtestReturn": -10.05
+      "backtestReturn": -9.62
     },
     {
       "code": "1608",
@@ -152,7 +152,27 @@
       "fairLow": 70.18,
       "fairHigh": 105.28,
       "technicalEntry": "等站回60MA",
-      "backtestReturn": -25.8
+      "backtestReturn": -26.52
+    },
+    {
+      "code": "1319",
+      "name": "東陽",
+      "market": "上市",
+      "close": 79.7,
+      "pe": 12.4,
+      "pb": 1.7,
+      "yieldPct": 6.27,
+      "roeEst": 13.71,
+      "valuationScore": 68,
+      "profitScore": 89,
+      "safetyScore": 92,
+      "growthScore": 100,
+      "totalScore": 85,
+      "valueTrapReasons": [],
+      "fairLow": 64.27,
+      "fairHigh": 96.41,
+      "technicalEntry": "站上20MA",
+      "backtestReturn": 2.05
     },
     {
       "code": "1229",
@@ -172,7 +192,7 @@
       "fairLow": 38.43,
       "fairHigh": 53.07,
       "technicalEntry": "站上20MA",
-      "backtestReturn": 9.84
+      "backtestReturn": 10.39
     },
     {
       "code": "3702",
@@ -214,7 +234,7 @@
       "fairLow": 232.06,
       "fairHigh": 348.09,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -6.09
+      "backtestReturn": -6.74
     },
     {
       "code": "5213",
@@ -258,7 +278,7 @@
       "fairLow": 68.91,
       "fairHigh": 95.16,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -8.38
+      "backtestReturn": -8.85
     },
     {
       "code": "3706",
@@ -278,7 +298,7 @@
       "fairLow": 56.48,
       "fairHigh": 77.99,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -11.69
+      "backtestReturn": -11.58
     },
     {
       "code": "2618",
@@ -298,7 +318,7 @@
       "fairLow": 49.19,
       "fairHigh": 73.79,
       "technicalEntry": "等20MA轉強",
-      "backtestReturn": 16.47
+      "backtestReturn": 17.45
     },
     {
       "code": "2385",
@@ -318,27 +338,27 @@
       "fairLow": 81.32,
       "fairHigh": 121.98,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -3.81
+      "backtestReturn": -4.27
     },
     {
-      "code": "1319",
-      "name": "東陽",
+      "code": "2543",
+      "name": "皇昌",
       "market": "上市",
-      "close": 75.7,
-      "pe": 12.4,
-      "pb": 1.7,
-      "yieldPct": 6.27,
-      "roeEst": 13.71,
+      "close": 31.25,
+      "pe": 10.18,
+      "pb": 1.63,
+      "yieldPct": 4.9,
+      "roeEst": 16.01,
       "valuationScore": 68,
       "profitScore": 89,
       "safetyScore": 92,
       "growthScore": 86,
       "totalScore": 82,
       "valueTrapReasons": [],
-      "fairLow": 61.05,
-      "fairHigh": 91.57,
+      "fairLow": 30.7,
+      "fairHigh": 46.05,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -2.7
+      "backtestReturn": -17.76
     },
     {
       "code": "2610",
@@ -364,7 +384,7 @@
       "code": "3022",
       "name": "威強電",
       "market": "上市",
-      "close": 101,
+      "close": 111,
       "pe": 14.16,
       "pb": 1.65,
       "yieldPct": 3.15,
@@ -375,10 +395,10 @@
       "growthScore": 100,
       "totalScore": 82,
       "valueTrapReasons": [],
-      "fairLow": 71.33,
-      "fairHigh": 106.99,
+      "fairLow": 78.39,
+      "fairHigh": 117.58,
       "technicalEntry": "站上20MA",
-      "backtestReturn": 9.78
+      "backtestReturn": 22.25
     },
     {
       "code": "2542",
@@ -400,7 +420,7 @@
       "fairLow": 49.8,
       "fairHigh": 74.69,
       "technicalEntry": "等站回60MA",
-      "backtestReturn": -4.07
+      "backtestReturn": -4.45
     },
     {
       "code": "4915",
@@ -422,7 +442,7 @@
       "fairLow": 46.56,
       "fairHigh": 64.3,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -25.51
+      "backtestReturn": -25.28
     },
     {
       "code": "1409",
@@ -444,7 +464,7 @@
       "fairLow": 35.11,
       "fairHigh": 48.48,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -15.42
+      "backtestReturn": -15.58
     },
     {
       "code": "5258",
@@ -466,7 +486,7 @@
       "fairLow": 45.59,
       "fairHigh": 68.39,
       "technicalEntry": "站上20MA",
-      "backtestReturn": 38.31
+      "backtestReturn": 38.48
     },
     {
       "code": "3005",
@@ -486,7 +506,7 @@
       "fairLow": 83.72,
       "fairHigh": 125.59,
       "technicalEntry": "站上20MA",
-      "backtestReturn": 6.84
+      "backtestReturn": 5.49
     },
     {
       "code": "2451",
@@ -506,7 +526,7 @@
       "fairLow": 700.68,
       "fairHigh": 1051.02,
       "technicalEntry": "站上20MA",
-      "backtestReturn": 6.74
+      "backtestReturn": 10.75
     },
     {
       "code": "8415",
@@ -548,7 +568,7 @@
       "fairLow": 26.61,
       "fairHigh": 36.74,
       "technicalEntry": "等20MA轉強",
-      "backtestReturn": 26.16
+      "backtestReturn": 27.23
     },
     {
       "code": "2474",
@@ -570,29 +590,7 @@
       "fairLow": 261.23,
       "fairHigh": 360.75,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -0.24
-    },
-    {
-      "code": "2543",
-      "name": "皇昌",
-      "market": "上市",
-      "close": 28.45,
-      "pe": 10.18,
-      "pb": 1.63,
-      "yieldPct": 4.9,
-      "roeEst": 16.01,
-      "valuationScore": 68,
-      "profitScore": 89,
-      "safetyScore": 92,
-      "growthScore": 64,
-      "totalScore": 78,
-      "valueTrapReasons": [
-        "長線仍偏弱"
-      ],
-      "fairLow": 27.95,
-      "fairHigh": 41.92,
-      "technicalEntry": "站上20MA",
-      "backtestReturn": -25.23
+      "backtestReturn": 0.24
     },
     {
       "code": "4938",
@@ -612,7 +610,7 @@
       "fairLow": 86.63,
       "fairHigh": 119.62,
       "technicalEntry": "站上20MA",
-      "backtestReturn": 4.17
+      "backtestReturn": 2.67
     },
     {
       "code": "2353",
@@ -632,7 +630,7 @@
       "fairLow": 27.96,
       "fairHigh": 38.6,
       "technicalEntry": "站上20MA",
-      "backtestReturn": -0.8
+      "backtestReturn": 0.32
     }
   ]
 }
